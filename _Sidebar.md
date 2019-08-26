@@ -1,6 +1,6 @@
 ## User Documentation
 - [[Installing]]
-- [[Manual Widevine installation]]
+- [[Widevine installation]]
 - [[Troubleshooting]]
 - [[Updating]]
 
