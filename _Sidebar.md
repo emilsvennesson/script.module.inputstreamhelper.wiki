@@ -1,10 +1,10 @@
-## User Documentation
+**User Documentation**
 - [[Installing]]
 - [[Widevine installation]]
 - [[Troubleshooting]]
 - [[Updating]]
 
-## Development
+**Development**
 - [[Ideas]]
 - [[Test plan]]
 - [[Testing]]
