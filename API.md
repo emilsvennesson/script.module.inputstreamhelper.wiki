@@ -4,6 +4,7 @@ https://github.com/emilsvennesson/script.module.inputstreamhelper/blob/master/ad
 *This API is included in v0.4.0*
 
 Possible actions include:
+
 |**Interface**              |**Action**                              |**Added since**
 |:--------------------------|:---------------------------------------|:--------------
 |**Settings**               |`/` or `/settings`                      |
