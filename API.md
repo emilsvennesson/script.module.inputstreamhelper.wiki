@@ -17,10 +17,10 @@ Possible actions include:
 
 If you would like to have InputStream Helper install the latest Widevine CDM, you can run:
 ```
-kodi-send -a 'RunPlugin(plugin://script.module.inputstreamhelper/widevine/install/latest)'
+RunPlugin(plugin://script.module.inputstreamhelper/widevine/install/latest)
 ```
 
 If you would like to check the installation for DRM playback, you can run:
 ```
-kodi-send -a 'RunPlugin(plugin://script.module.inputstreamhelper/check/mpd/widevine)'
+RunPlugin(plugin://script.module.inputstreamhelper/check/mpd/widevine)
 ```
