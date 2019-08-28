@@ -12,6 +12,10 @@ This is the collaborative space for the InputStream Helper add-on.
 - [[Troubleshooting]]
 - [[Updating]]
 
+## Developer Documentation
+- [[API]]
+- [[Integration]]
+
 ## Development
 - [[Ideas]]
 - [[Test plan]]
