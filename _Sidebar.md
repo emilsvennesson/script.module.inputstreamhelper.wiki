@@ -1,8 +1,7 @@
 **User Documentation**
 - [[Installing]]
-- [[Widevine installation]]
 - [[Troubleshooting]]
-- [[Updating]]
+- [[Widevine installation]]
 
 **Developer Documentation**
 - [[API]]
