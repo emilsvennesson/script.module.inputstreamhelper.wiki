@@ -8,9 +8,8 @@ This is the collaborative space for the InputStream Helper add-on.
 
 ## User Documentation
 - [[Installing]]
-- [[Widevine installation]]
 - [[Troubleshooting]]
-- [[Updating]]
+- [[Widevine installation]]
 
 ## Developer Documentation
 - [[API]]
