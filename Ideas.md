@@ -16,6 +16,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - An Info settings category with information on the currently installed Widevine/ChromeOS
 
 ## Features
+- Improve performance
+- Restructure code
+- Better unicode handling (remove kodi-six)
 - Backup and recover older Widevine CDM releases
 - End-user docs in Wiki on how to troubleshoot and fix Widevine issues
 - An API for developers to integrate with #91
