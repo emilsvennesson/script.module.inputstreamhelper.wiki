@@ -1,0 +1,22 @@
+We welcome others to contribute or help out with any of the below ideas.
+If you have more ideas, feel free to add them here, or discuss them in a [GitHub issue](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/new?template=propose_feature.md).
+
+## Visual improvements
+- Improve the communication in the dialogs for non-technical users
+- Use a single progress bar for downloading and extraction
+
+## Settings
+- Configure the frequency of Widevine checking for new releases
+- Maybe a way to influence the HWID to be used (auto, or manually configured) (ARM)
+- Configure the temporary location for download and extraction (ARM) #21
+- Number of backups to keep #36
+- A non-interactive option, when set, inputstreamhelper will just upgrade without asking questions
+- An option to pin to a specific version
+- An option that would only upgrade when Widevine fails (revoked or incompatible)
+- An Info settings category with information on the currently installed Widevine/ChromeOS
+
+## Features
+- Backup and recover older Widevine CDM releases
+- End-user docs in Wiki on how to troubleshoot and fix Widevine issues
+- An API for developers to integrate with #91
+- Add-on developer docs in Wiki on how add-ons should refer to our settings-page
