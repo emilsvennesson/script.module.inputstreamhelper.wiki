@@ -4,6 +4,10 @@
 - [[Troubleshooting]]
 - [[Updating]]
 
+**Developer Documentation**
+- [[API]]
+- [[Integration]]
+
 **Development**
 - [[Ideas]]
 - [[Test plan]]
