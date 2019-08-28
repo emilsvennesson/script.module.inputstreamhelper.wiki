@@ -7,9 +7,9 @@ Possible actions include:
 
 |**Interface**              |**Action**                              |**Added since**
 |:--------------------------|:---------------------------------------|:--------------
-|**Settings**               |`/` or `/settings`                      |
-|**Check**                  |`/check/<protocol>`                     |
+|Open settings              |`/` or `/settings`                      |
+|Check installation         |`/check/<protocol>`                     |
 |                           |`/check/<protocol>/<drm>`               |
-|**Remove Widevine**        |`/widevine/remove`                      |
-|**Install Widevine**       |`/widevine/install`                     |
+|Remove Widevine CDM        |`/widevine/remove`                      |
+|(Re)install Widevine CDM   |`/widevine/install`                     |
 |                           |`/widevine/install/latest`              |
