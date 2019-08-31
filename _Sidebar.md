@@ -14,5 +14,5 @@
 - [[Translations]]
 
 **About**<br/>
-[Kodi wiki](https://kodi.wiki/view/Add-on:InputStream_Helper)
+[Kodi wiki](https://kodi.wiki/view/Add-on:InputStream_Helper),
 [Widevine news](https://www.widevine.com/news)
