@@ -20,7 +20,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Restructure code
 - Better unicode handling (remove kodi-six)
 - Backup and recover older Widevine CDM releases
-- End-user docs in Wiki on how to troubleshoot and fix Widevine issues
-- An API for developers to integrate with #91
-- Add-on developer docs in Wiki on how add-ons should refer to our settings-page
+- ~End-user docs in Wiki on how to troubleshoot and fix Widevine issues~
+- ~An API for developers to integrate with~ #91
+- ~Add-on developer docs in Wiki on how add-ons should refer to our settings-page~
 - Better/faster CDM extraction on ARM
