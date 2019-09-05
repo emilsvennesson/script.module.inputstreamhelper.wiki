@@ -29,7 +29,7 @@ if __name__ == '__main__':
 
 The Helper class takes two arguments: protocol (the media streaming protocol) and the optional argument 'drm'.
 
-It is recommended to not add your InputStream add-on as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
+**NOTE:** It is recommended to not add your InputStream add-on as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
 
 ### Accepted protocol arguments: ##
  * **mpd** -- *MPEG-DASH*
