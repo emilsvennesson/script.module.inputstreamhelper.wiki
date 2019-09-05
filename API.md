@@ -11,8 +11,8 @@ Possible actions include:
 |                           |`settings`                              |
 |Check installation         |`check_inputstream,<protocol>`          |
 |                           |`check_inputstream,<protocol>,<drm>`    |
-|Remove Widevine CDM        |`widevine_remove`                       |
 |(Re)install Widevine CDM   |`widevine_install`                      |
+|Remove Widevine CDM        |`widevine_remove`                       |
 
 If you would like to have InputStream Helper install the latest Widevine CDM, you can run:
 ```
