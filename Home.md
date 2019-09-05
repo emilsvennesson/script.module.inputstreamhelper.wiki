@@ -10,7 +10,6 @@ This is the collaborative space for the InputStream Helper add-on.
 ## User Documentation
 - [[Installing]]
 - [[Troubleshooting]]
-- [[Widevine installation]]
 
 ## Developer Documentation
 - [[API]]
