@@ -1,3 +1,4 @@
+## Integrating in your add-on
 Below is an example of how to integrate InputStream Helper in your add-on.
 
 ```python
@@ -30,12 +31,42 @@ The Helper class takes two arguments: protocol (the media streaming protocol) an
 
 It is recommended to not add your InputStream add-on as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
 
-## Accepted protocol arguments: ##
+### Accepted protocol arguments: ##
  * **mpd** -- *MPEG-DASH*
  * **ism** -- *Microsoft Smooth Streaming*
  * **hls** -- *HTTP Live Streaming from Apple*
  * **rtmp** -- *Real-Time Messaging Protocol*
 
-## Accepted drm arguments: ##
+### Accepted drm arguments: ##
  * widevine
  * com.widevine.alpha
+
+## Integrating in your add-on settings
+In order to help in troubleshooting playback issues in your add-on, it could be useful to give your users direct access to the information and controls of InputStream Helper.
+
+Typically an add-on has a special section in its settings named **Troubleshooting** or **Expert**, you could add any of the below there.
+
+### Access to Kodi/Add-on/Widevine version information
+If you like you can add something like this in your `resources/settings.xml`.
+```xml
+<setting label="InputStream Helper information" type="action" id="ishelper_info" action="RunScript(script.module.inputstreamhelper,info)"/>
+```
+
+### Access to InputStream Helper settings
+If you wish to give users the ability to open the InputStream Helper directly from your settings, you can add this to your `resources/settings.xml`.
+```xml
+<setting label="InputStream Helper settings..." type="action" id="ishelper_settings" option="close" action="Addon.OpenSettings(script.module.inputstreamhelper)"/>
+```
+
+In this case you may want to add in gray/italic *"(for protected content)"* or *"(for Widevine DRM content)"*.
+
+### Access to (re)install Widevine
+If you consider it useful that the user can install or reinstall Widevine, you could add the following to your `resources/settings.xml`.
+```xml
+<setting label="(Re)install Widevine CDM..." type="action" id="install_widevine" action="RunScript(script.module.inputstreamhelper,widevine_install)" visible="!system.platform.android"/>
+```
+
+or to remove Widevine:
+```xml
+<setting label="Remove Widevine CDM..." type="action" id="remove_widevine" action="RunScript(script.module.inputstreamhelper, widevine_remove)" visible="!system.platform.android"/>
+```
