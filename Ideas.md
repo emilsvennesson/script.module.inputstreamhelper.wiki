@@ -6,14 +6,14 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Use a single progress bar for downloading and extraction
 
 ## Settings
+- ~An Info settings category with information on the currently installed Widevine/ChromeOS~
 - Configure the frequency of Widevine checking for new releases
 - Maybe a way to influence the HWID to be used (auto, or manually configured) (ARM)
 - Configure the temporary location for download and extraction (ARM) #21
 - Number of backups to keep #36
-- A non-interactive option, when set, inputstreamhelper will just upgrade without asking questions
+- A non-interactive option, when set, Inputstream Helper will just upgrade without asking questions
 - An option to pin to a specific version
 - An option that would only upgrade when Widevine fails (revoked or incompatible)
-- An Info settings category with information on the currently installed Widevine/ChromeOS
 
 ## Features
 - Improve performance
