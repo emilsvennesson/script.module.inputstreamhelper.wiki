@@ -11,6 +11,7 @@ Possible actions include:
 |                           |`settings`                              |
 |Check installation         |`check_inputstream,<protocol>`          |
 |                           |`check_inputstream,<protocol>,<drm>`    |
+|InputStream information    |`info`                                  |
 |(Re)install Widevine CDM   |`widevine_install`                      |
 |Remove Widevine CDM        |`widevine_remove`                       |
 
@@ -22,4 +23,9 @@ RunScript(script.module.inputstreamhelper,widevine_install)
 If you would like to check the installation for DRM playback, you can run:
 ```
 RunScript(script.module.inputstreamhelper,check_inputstream,mpd,widevine)
+```
+
+If you would like to get information about your system, you can run:
+```
+RunScript(script.module.inputstreamhelper,info)
 ```
