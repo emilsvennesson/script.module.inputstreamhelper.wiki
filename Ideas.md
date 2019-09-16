@@ -7,9 +7,9 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 
 ## Settings
 - ~An Info settings category with information on the currently installed Widevine/ChromeOS~
-- Configure the frequency of Widevine checking for new releases
+- ~Configure the frequency of Widevine checking for new releases~ #173
 - Maybe a way to influence the HWID to be used (auto, or manually configured) (ARM)
-- Configure the temporary location for download and extraction (ARM) #21
+- ~Configure the temporary location for download and extraction (ARM)~ #21
 - Number of backups to keep #36
 - A non-interactive option, when set, Inputstream Helper will just upgrade without asking questions
 - An option to pin to a specific version
@@ -18,7 +18,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 ## Features
 - Improve performance
 - Restructure code
-- Better unicode handling (remove kodi-six)
+- ~Better unicode handling (remove kodi-six)~ #102 #169
 - Backup and recover older Widevine CDM releases
 - ~End-user docs in Wiki on how to troubleshoot and fix Widevine issues~
 - ~An API for developers to integrate with~ #91
