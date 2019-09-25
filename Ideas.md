@@ -10,8 +10,8 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Configure the frequency of Widevine checking for new releases~ #173
 - Maybe a way to influence the HWID to be used (auto, or manually configured) (ARM)
 - ~Configure the temporary location for download and extraction (ARM)~ #21
-- Number of backups to keep #36
-- A non-interactive option, when set, Inputstream Helper will just upgrade without asking questions
+- Number of backups to keep #36 #193
+- A non-interactive option, when set, Inputstream Helper will just upgrade without asking questions #202
 - An option to pin to a specific version
 - An option that would only upgrade when Widevine fails (revoked or incompatible)
 
@@ -19,7 +19,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Improve performance
 - Restructure code
 - ~Better unicode handling (remove kodi-six)~ #102 #169
-- Backup and recover older Widevine CDM releases
+- Backup and recover older Widevine CDM releases #193
 - ~End-user docs in Wiki on how to troubleshoot and fix Widevine issues~
 - ~An API for developers to integrate with~ #91
 - ~Add-on developer docs in Wiki on how add-ons should refer to our settings-page~
