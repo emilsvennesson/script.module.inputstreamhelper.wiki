@@ -14,22 +14,28 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#21](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/21)
 - Number of backups to keep
   [#36](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/36)
+  [#165](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/165)
   [#193](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/193)
 - A non-interactive option, when set, Inputstream Helper will just upgrade without asking questions
   [#202](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/202)
 - An option to pin to a specific version
 - An option that would only upgrade when Widevine fails (revoked or incompatible)
+  [#69](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/69)
 
 ## Features
 - Improve performance
+  [#89](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/89)
 - Restructure code
+  [#94](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/94)
 - ~Better unicode handling (remove kodi-six)~
   [#102](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/102)
   [#169](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/169)
 - Backup and recover older Widevine CDM releases
+  [#165](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/165)
   [#193](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/193)
 - ~End-user docs in Wiki on how to troubleshoot and fix Widevine issues~
 - ~An API for developers to integrate with~
   [#91](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/91)
 - ~Add-on developer docs in Wiki on how add-ons should refer to our settings-page~
 - Better/faster CDM extraction on ARM
+  [#72](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/72)
