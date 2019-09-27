@@ -5,7 +5,6 @@ Below is an example of how to integrate InputStream Helper in your add-on.
 import sys
 import xbmcgui
 import xbmcplugin
-import inputstreamhelper
 
 PROTOCOL = 'mpd'
 DRM = 'com.widevine.alpha'
@@ -14,6 +13,7 @@ LICENSE_URL = 'https://cwip-shaka-proxy.appspot.com/no_auth'
 
 
 def play():
+    import inputstreamhelper  # pylint: disable=import-outside-toplevel
     is_helper = inputstreamhelper.Helper(PROTOCOL, drm=DRM)
     if is_helper.check_inputstream():
         playitem = xbmcgui.ListItem(path=STREAM_URL)
@@ -30,6 +30,8 @@ if __name__ == '__main__':
 The Helper class takes two arguments: protocol (the media streaming protocol) and the optional argument 'drm'.
 
 **NOTE:** It is recommended to not add your InputStream add-on as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
+
+**NOTE:** Also notice that we recommend to import **inputstreamhelper** in the block where it will be used (contrary to general Python practices). This avoids adding to the start-up time of your add-on ([especially on Raspberry Pi](https://github.com/pietje666/plugin.video.vrt.nu/wiki/Philosophy#importing-libraries-on-raspberry-pi)). This is an advice you can also use within your add-on to speed up load times.
 
 ### Accepted protocol arguments: ##
  * **mpd** -- *MPEG-DASH*
