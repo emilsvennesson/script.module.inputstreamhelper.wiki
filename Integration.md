@@ -13,8 +13,9 @@ LICENSE_URL = 'https://cwip-shaka-proxy.appspot.com/no_auth'
 
 
 def play():
-    import inputstreamhelper  # pylint: disable=import-outside-toplevel
-    is_helper = inputstreamhelper.Helper(PROTOCOL, drm=DRM)
+    from inputstreamhelper import Helper  # pylint: disable=import-outside-toplevel
+
+    is_helper = Helper(PROTOCOL, drm=DRM)
     if is_helper.check_inputstream():
         playitem = xbmcgui.ListItem(path=STREAM_URL)
         playitem.setProperty('inputstreamaddon', is_helper.inputstream_addon)
