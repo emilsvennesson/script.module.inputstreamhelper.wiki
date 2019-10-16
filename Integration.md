@@ -30,8 +30,6 @@ if __name__ == '__main__':
 
 The Helper class takes two arguments: protocol (the media streaming protocol) and the optional argument 'drm'.
 
-**NOTE:** It is recommended to not add your InputStream add-on as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
-
 **NOTE:** Also notice that we recommend to import **inputstreamhelper** in the block where it will be used (contrary to general Python practices). This avoids adding to the start-up time of your add-on ([especially on Raspberry Pi](https://github.com/pietje666/plugin.video.vrt.nu/wiki/Philosophy#importing-libraries-on-raspberry-pi)). This is an advice you can also use within your add-on to speed up load times.
 
 ### Accepted protocol arguments: ##
@@ -43,6 +41,24 @@ The Helper class takes two arguments: protocol (the media streaming protocol) an
 ### Accepted drm arguments: ##
  * widevine
  * com.widevine.alpha
+
+
+## Integration in your addon.xml
+It is recommended to not add your InputStream add-on (e.g. **inputstream.adaptive**) as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
+
+So we expect to have this add:
+```xml
+<addon ...>
+    ...
+    <requires>
+        ...
+        <import addon="script.module.inputstreamhelper" version="0.4.2"/>
+        ...
+    </requires>
+    ...
+</addon>
+```
+
 
 ## Integrating in your add-on settings
 In order to help in troubleshooting playback issues in your add-on, it could be useful to give your users direct access to the information and controls of InputStream Helper.
