@@ -19,5 +19,4 @@ This is the collaborative space for the InputStream Helper add-on.
 ## Development
 - [[Ideas]]
 - [[Test plan]]
-- [[Testing]]
 - [[Translations]]
