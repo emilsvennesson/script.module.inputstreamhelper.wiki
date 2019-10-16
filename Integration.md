@@ -30,8 +30,6 @@ if __name__ == '__main__':
 
 The Helper class takes two arguments: protocol (the media streaming protocol) and the optional argument 'drm'.
 
-**NOTE:** Also notice that we recommend to import **inputstreamhelper** in the block where it will be used (contrary to general Python practices). This avoids adding to the start-up time of your add-on ([especially on Raspberry Pi](https://github.com/pietje666/plugin.video.vrt.nu/wiki/Philosophy#importing-libraries-on-raspberry-pi)). This is an advice you can also use within your add-on to speed up load times.
-
 ### Accepted protocol arguments: ##
  * **mpd** -- *MPEG-DASH*
  * **ism** -- *Microsoft Smooth Streaming*
@@ -41,6 +39,8 @@ The Helper class takes two arguments: protocol (the media streaming protocol) an
 ### Accepted drm arguments: ##
  * widevine
  * com.widevine.alpha
+
+**NOTE:** Also notice that we recommend to import **inputstreamhelper** in the block where it will be used (contrary to general Python practices). This avoids adding to the start-up time of your add-on ([especially on Raspberry Pi](https://github.com/pietje666/plugin.video.vrt.nu/wiki/Philosophy#importing-libraries-on-raspberry-pi)). This is an advice you can also use within your add-on to speed up load times.
 
 
 ## Integrating in your addon.xml
