@@ -5,11 +5,11 @@
 **Developer Documentation**
 - [[API]]
 - [[Integration]]
+- [[Testing]]
 
 **Development**
 - [[Ideas]]
 - [[Test plan]]
-- [[Testing]]
 - [[Translations]]
 
 **About**<br/>
