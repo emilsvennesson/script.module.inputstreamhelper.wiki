@@ -43,7 +43,7 @@ The Helper class takes two arguments: protocol (the media streaming protocol) an
  * com.widevine.alpha
 
 
-## Integration in your addon.xml
+## Integrating in your addon.xml
 It is recommended to not add your InputStream add-on (e.g. **inputstream.adaptive**) as a dependency in addon.xml. It can cause confusion with users not being able to install your add-on because the InputStream add-on is disabled. InputStream Helper addresses issues such as these and helps the user to install/enable required InputStream components.
 
 So we expect to have this add:
