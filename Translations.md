@@ -5,6 +5,7 @@
   - 900-999: Troubleshooting
 
 ## Translators
+- Croatian **hr_hr** *-- @arvvoid*
 - Dutch **nl_nl** *-- @mediaminister, @basrieter, @dnicolaas*
 - French **fr_fr** *-- @brunoduc*
 - German **de_de** *-- @flubshi, @horstle, @asciidisco*
