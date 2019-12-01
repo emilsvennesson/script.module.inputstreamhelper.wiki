@@ -68,13 +68,13 @@ Typically an add-on has a special section in its settings named **Troubleshootin
 ### Access to Kodi/Add-on/Widevine version information
 If you like you can add something like this in your `resources/settings.xml`.
 ```xml
-<setting label="InputStream Helper information" type="action" id="ishelper_info" action="RunScript(script.module.inputstreamhelper,info)"/>
+<setting label="InputStream Helper information" type="action" action="RunScript(script.module.inputstreamhelper,info)"/>
 ```
 
 ### Access to InputStream Helper settings
 If you wish to give users the ability to open the InputStream Helper directly from your settings, you can add this to your `resources/settings.xml`.
 ```xml
-<setting label="InputStream Helper settings..." type="action" id="ishelper_settings" option="close" action="Addon.OpenSettings(script.module.inputstreamhelper)"/>
+<setting label="InputStream Helper settings..." type="action" option="close" action="Addon.OpenSettings(script.module.inputstreamhelper)"/>
 ```
 
 In this case you may want to add in gray/italic *"(for protected content)"* or *"(for Widevine DRM content)"*.
@@ -82,10 +82,10 @@ In this case you may want to add in gray/italic *"(for protected content)"* or *
 ### Access to (re)install Widevine
 If you consider it useful that the user can install or reinstall Widevine, you could add the following to your `resources/settings.xml`.
 ```xml
-<setting label="(Re)install Widevine CDM..." type="action" id="install_widevine" action="RunScript(script.module.inputstreamhelper,widevine_install)" visible="!system.platform.android"/>
+<setting label="(Re)install Widevine CDM..." type="action" action="RunScript(script.module.inputstreamhelper,widevine_install)" visible="!system.platform.android"/>
 ```
 
 or to remove Widevine:
 ```xml
-<setting label="Remove Widevine CDM..." type="action" id="remove_widevine" action="RunScript(script.module.inputstreamhelper, widevine_remove)" visible="!system.platform.android"/>
+<setting label="Remove Widevine CDM..." type="action" action="RunScript(script.module.inputstreamhelper, widevine_remove)" visible="!system.platform.android"/>
 ```
