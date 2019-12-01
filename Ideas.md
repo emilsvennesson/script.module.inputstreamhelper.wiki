@@ -12,7 +12,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - Maybe a way to influence the HWID to be used (auto, or manually configured) (ARM)
 - ~Configure the temporary location for download and extraction (ARM)~
   [#21](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/21)
-- Number of backups to keep
+- ~Number of backups to keep~
   [#36](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/36)
   [#165](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/165)
   [#193](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/193)
