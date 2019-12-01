@@ -74,7 +74,7 @@ If you like you can add something like this in your `resources/settings.xml`.
 ### Access to InputStream Helper settings
 If you wish to give users the ability to open the InputStream Helper directly from your settings, you can add this to your `resources/settings.xml`.
 ```xml
-<setting label="InputStream Helper settings..." type="action" option="close" action="Addon.OpenSettings(script.module.inputstreamhelper)"/>
+<setting label="InputStream Helper settings..." type="action" action="Addon.OpenSettings(script.module.inputstreamhelper)" option="close"/>
 ```
 
 In this case you may want to add in gray/italic *"(for protected content)"* or *"(for Widevine DRM content)"*.
