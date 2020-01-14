@@ -20,7 +20,9 @@ We currently have the following translators, so if you propose changes, please a
 |Swedish    |sv_se   |@emilsvennesson
 
 ## Translations index
-- Free form 30000-30399
-- Information dialog 30800-30899
-- Settings 30900-30999
-  - 900-999: Troubleshooting
+
+|Range       |Description
+|------------|-------------------------
+|30000-30399 |Free form 
+|30800-30899 |Information dialog
+|30900-30999 |Settings 
