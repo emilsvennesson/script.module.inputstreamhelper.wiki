@@ -6,6 +6,7 @@
 
 ## Translators
 We currently have the following translators, so if you propose changes, please add the below GitHub handles in your PR.
+
 |Language   |ISO code|Translators
 |-----------|--------|-----------------------------------------
 |German     |de_de   |@flubshi, @horstle, @asciidisco
