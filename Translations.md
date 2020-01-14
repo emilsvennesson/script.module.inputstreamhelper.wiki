@@ -1,6 +1,6 @@
 Translations can be contributed by proposing a new po-file in your language, or proposing changes to the existing translations.
 
-The existing translations are available from: https://github.com/im85288/service.upnext/tree/master/resources/language
+The existing translations are available from: https://github.com/emilsvennesson/script.module.inputstreamhelper/tree/master/resources/language
 
 ## Translators
 We currently have the following translators, so if you propose changes, please add the below GitHub handles in your PR.
