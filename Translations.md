@@ -1,8 +1,6 @@
-## Translations index
-- Free form 30000-30399
-- Information dialog 30800-30899
-- Settings 30900-30999
-  - 900-999: Troubleshooting
+Translations can be contributed by proposing a new po-file in your language, or proposing changes to the existing translations.
+
+The existing translations are available from: https://github.com/im85288/service.upnext/tree/master/resources/language
 
 ## Translators
 We currently have the following translators, so if you propose changes, please add the below GitHub handles in your PR.
@@ -20,3 +18,9 @@ We currently have the following translators, so if you propose changes, please a
 |Dutch      |nl_nl   |@mediaminister, @basrieter, @dnicolaas
 |Russian    |ru_ru   |@vlmaksime
 |Swedish    |sv_se   |@emilsvennesson
+
+## Translations index
+- Free form 30000-30399
+- Information dialog 30800-30899
+- Settings 30900-30999
+  - 900-999: Troubleshooting
