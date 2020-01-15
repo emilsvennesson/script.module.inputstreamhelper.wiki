@@ -19,6 +19,12 @@ We currently have the following translators, so if you propose changes, please a
 |Russian    |ru_ru   |@vlmaksime
 |Swedish    |sv_se   |@emilsvennesson
 
+## Related projects
+These projects have translations and translators we could reach out to:
+- **inputstream.adaptive**: [translations](https://github.com/peak3d/inputstream.adaptive/tree/master/inputstream.adaptive/resources/language)
+- **InputStream Helper**: [translations](https://github.com/emilsvennesson/script.module.inputstreamhelper/tree/master/resources/language)
+- **Netflix**: [translations](https://github.com/CastagnaIT/plugin.video.netflix/tree/master/resources/language)
+
 ## Translations index
 
 |Range       |Description
