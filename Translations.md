@@ -7,11 +7,9 @@ We currently have the following translators, so if you propose changes, please a
 
 |Language   |ISO code|Translators
 |-----------|--------|-----------------------------------------
-|Czech      |cs_cz   |
 |German     |de_de   |@flubshi, @horstle, @asciidisco
 |Greek      |el_gr   |@Twilight0, @paraskevasleivadaros
 |**English**|en_gb   |*(default language)*
-|Spanish    |es_es   |
 |French     |fr_fr   |@brunoduc
 |Croatian   |hr_hr   |@arvvoid
 |Hungarian  |hu_hu   |@frodo19
@@ -19,10 +17,7 @@ We currently have the following translators, so if you propose changes, please a
 |Japanese   |ja_jp   |@Thunderbird2086
 |Korean     |ko_kr   |@Thunderbird2086
 |Dutch      |nl_nl   |@mediaminister, @basrieter, @dnicolaas
-|Polish     |pl_pl   |
-|Brazilian  |pt_br   |
 |Russian    |ru_ru   |@vlmaksime
-|Slovak     |sk_sk   |
 |Swedish    |sv_se   |@emilsvennesson
 
 ## Related projects
