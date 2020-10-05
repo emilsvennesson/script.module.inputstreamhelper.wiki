@@ -18,7 +18,7 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
   [#193](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/193)
 - A non-interactive option, when set, Inputstream Helper will just upgrade without asking questions
   [#202](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/202)
-- An option to pin to a specific version
+- An option to pin to a specific version *(just disable InputStream Helper?)*
 - An option that would only upgrade when Widevine fails (revoked or incompatible)
   [#69](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/69)
 
