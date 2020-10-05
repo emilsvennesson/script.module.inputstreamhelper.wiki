@@ -30,12 +30,13 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Better unicode handling (remove kodi-six)~
   [#102](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/102)
   [#169](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/169)
-- Backup and recover older Widevine CDM releases
+- ~Backup and recover older Widevine CDM releases~
   [#165](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/165)
   [#193](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/193)
 - ~End-user docs in Wiki on how to troubleshoot and fix Widevine issues~
 - ~An API for developers to integrate with~
   [#91](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/91)
 - ~Add-on developer docs in Wiki on how add-ons should refer to our settings-page~
-- Better/faster CDM extraction on ARM
+- ~Better/faster CDM extraction on ARM~
   [#72](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/72)
+  [#348](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/348)
