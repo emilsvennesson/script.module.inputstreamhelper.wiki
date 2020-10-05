@@ -2,8 +2,10 @@ We welcome others to contribute or help out with any of the below ideas.
 If you have more ideas, feel free to add them here, or discuss them in a [GitHub issue](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/new?template=propose_feature.md).
 
 ## Visual improvements
-- Improve the communication in the dialogs for non-technical users
-- Use a single progress bar for downloading and extraction
+- ~Improve the communication in the dialogs for non-technical users~
+- ~Use a single progress bar for downloading and extraction~
+- Add an InputStream Helper icon
+  [#398](https://github.com/emilsvennesson/script.module.inputstreamhelper/pull/398)
 
 ## Settings
 - ~An Info settings category with information on the currently installed Widevine/ChromeOS~
@@ -40,3 +42,10 @@ If you have more ideas, feel free to add them here, or discuss them in a [GitHub
 - ~Better/faster CDM extraction on ARM~
   [#72](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/72)
   [#348](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/348)
+- Support vendor-distributed Widevine
+  [#229](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/229)
+- Revert to any online Widevine CDM version available
+- Implement ffmpegdirect support
+  [#270](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/270)
+- Implement Microsoft PlayReady support
+  [#389](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/389)
