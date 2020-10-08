@@ -11,6 +11,7 @@
 - [[Ideas]]
 - [[Test plan]]
 - [[Translations]]
+- [[ChromeOS extraction]]
 
 **About**<br/>
 [Kodi wiki](https://kodi.wiki/view/Add-on:InputStream_Helper),
