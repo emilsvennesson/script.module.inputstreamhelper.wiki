@@ -28,6 +28,7 @@ Using the following payload for canary:
 
 Using the following payload for stable:
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <request requestid="33041542-1d01-475b-84fd-ccb6e8e4e3cb" sessionid="deea5477-4296-41ed-b627-2dd1063d311a" protocol="3.0" updater="ChromeOSUpdateEngine" updaterversion="0.1.0.0" installsource="ondemandupdate" ismachine="1">
     <os version="Indy" platform="Chrome OS" sp="12499.51.0_x86_64"></os>
     <app appid="{BD7F7139-CC18-49C1-A847-33F155CCBCA8}" version="12499.51.0" track="stable-channel" lang="en-US" board="nocturne-signed-mpkeys" hardware_class="NOCTURNE D5B-A5F-B47-H6A-A5L" delta_okay="false" fw_version="" ec_version="" installdate="4683" >                                                                
