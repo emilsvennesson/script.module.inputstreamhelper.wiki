@@ -1,4 +1,6 @@
-## Extracting from stable releases
+## Extracting from stable recovery releases
+This is what is implemented currently in InputStream Helper.
+
 1. Download one of the images from https://dl.google.com/dl/edgedl/chromeos/recovery/recovery.json
 2. &lt;TBD&gt;
 
