@@ -2,6 +2,8 @@
 
 As some vendors want to supply their own Widevine CDM with their system, it is important to have support for this in InputStream Helper as well as other add-ons that want to implement this.
 
+The below design is the result of a thought-process on the Add-ons internal Slack channel with a lot of stakeholders. An earlier discussion is found in issue [#229](https://github.com/emilsvennesson/script.module.inputstreamhelper/issues/229).
+
 ## Design
 - The vendor supplies a *libwidevinecdm-vendor.so* in the `DECRYPTERPATH`
 - InputStream Helper checks if this file exists, and if not already, links it as *libwidevinecdm.so*
