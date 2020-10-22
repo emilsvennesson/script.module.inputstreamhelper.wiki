@@ -1,0 +1,22 @@
+*Draft*
+
+As some vendors want to supply their own Widevine CDM with their system, it is important to have support for this in InputStream Helper as well as other add-ons that want to implement this.
+
+## Design
+- The vendor supplies a *libwidevinecdm-vendor.so* in the `DECRYPTERPATH`
+- InputStream Helper checks if this file exists, and if not already, links it as *libwidevinecdm.so*
+- InputStream Helper will skip trying to update *libwidevinecdm.so* and provide no options related to this to the user
+- InputStream Helper will indicate in the Information pane and in the settings that *Widevine CDM is supplied by the vendor*
+
+## Vendor-implemented changes
+- The vendor can move `DECRYPTERPATH` out of the Kodi home directory (`special://home/cdm`) as long as it is writable
+- The vendor can make *libwidevinecdm.so* immutable (`chattr +i`)
+- The vendor can already supply its *libwidevinecdm-vendor.so* as *libwidevinecdm.so* so this setup works out-of-the-box by default
+
+## Notes
+- Alternatively, moving the vendor-supplied *libwidevinecdm.so* to a read-only location would work
+  - But this requires a new location in Kodi or inputstream.adaptive to be used for this (needs upstream approval/work)
+  - Currently InputStream Helper cannot impose this on other add-ons (add-ons should be free to not require ISH)
+- A read-only *libwidevinecdm.so* inside `DECRYPTERPATH` is not possible
+  - `DECRYPTERPATH` needs to be writeable by **inputstream.adaptive** and as such needs to be writable
+  - This means that the Kodi user can remove this library, so does not help
