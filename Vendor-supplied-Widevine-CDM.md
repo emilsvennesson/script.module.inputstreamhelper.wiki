@@ -20,8 +20,8 @@ The below design is the result of a thought-process on the Add-ons internal Slac
   - But this requires a new location in Kodi or **inputstream.adaptive** to be used for this (needs upstream approval/work)
   - Currently InputStream Helper cannot impose this on other add-ons (add-ons should be free to not require ISH)
 - A read-only *libwidevinecdm.so* inside `DECRYPTERPATH` is not possible
-  - `DECRYPTERPATH` needs to be writeable by **inputstream.adaptive** and as such needs to be writable
-  - This means that the Kodi user can remove this library, so does not help
+  - `DECRYPTERPATH` needs to be writeable by **inputstream.adaptive**, so Kodi requires write access to this directory
+  - As a result the Kodi user can remove this read-only library, so does not help
 - Existing add-ons could replace *libwidevinecdm.so* that is why the vendor-supplied Widevine is named differently
   - This does not protect *libwidevinecdm.so* fully, a user can still remove that file
   - But it does protect us from incidental removal by other scripts/procedures, intentional or not
