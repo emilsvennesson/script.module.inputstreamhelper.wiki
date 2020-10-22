@@ -20,3 +20,4 @@ As some vendors want to supply their own Widevine CDM with their system, it is i
 - A read-only *libwidevinecdm.so* inside `DECRYPTERPATH` is not possible
   - `DECRYPTERPATH` needs to be writeable by **inputstream.adaptive** and as such needs to be writable
   - This means that the Kodi user can remove this library, so does not help
+- Existing add-ons could replace *libwidevinecdm.so* that is why the vendor-supplied Widevine is named differently
