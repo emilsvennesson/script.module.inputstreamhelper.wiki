@@ -15,7 +15,7 @@ As some vendors want to supply their own Widevine CDM with their system, it is i
 
 ## Notes
 - Alternatively, moving the vendor-supplied *libwidevinecdm.so* to a read-only location would work
-  - But this requires a new location in Kodi or inputstream.adaptive to be used for this (needs upstream approval/work)
+  - But this requires a new location in Kodi or **inputstream.adaptive** to be used for this (needs upstream approval/work)
   - Currently InputStream Helper cannot impose this on other add-ons (add-ons should be free to not require ISH)
 - A read-only *libwidevinecdm.so* inside `DECRYPTERPATH` is not possible
   - `DECRYPTERPATH` needs to be writeable by **inputstream.adaptive** and as such needs to be writable
