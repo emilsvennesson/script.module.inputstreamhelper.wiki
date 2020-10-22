@@ -1,4 +1,4 @@
-*Draft*
+*Status: draft*
 
 As some vendors want to supply their own Widevine CDM with their system, it is important to have support for this in InputStream Helper as well as other add-ons that want to implement this.
 
