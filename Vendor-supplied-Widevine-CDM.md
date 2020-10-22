@@ -21,3 +21,5 @@ As some vendors want to supply their own Widevine CDM with their system, it is i
   - `DECRYPTERPATH` needs to be writeable by **inputstream.adaptive** and as such needs to be writable
   - This means that the Kodi user can remove this library, so does not help
 - Existing add-ons could replace *libwidevinecdm.so* that is why the vendor-supplied Widevine is named differently
+  - This does not protect *libwidevinecdm.so* fully, a user can still remove that file
+  - But it does protect us from incidental removal by other scripts/procedures, intentional or not
