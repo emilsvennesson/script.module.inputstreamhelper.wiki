@@ -6,6 +6,7 @@
 - [[API]]
 - [[Integration]]
 - [[Testing]]
+- [[Vendor-supplied Widevine CDM]]
 
 **Development**
 - [[Ideas]]
