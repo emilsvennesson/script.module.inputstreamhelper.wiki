@@ -15,6 +15,7 @@ This is the collaborative space for the InputStream Helper add-on.
 - [[API]]
 - [[Integration]]
 - [[Testing]]
+- [[Vendor-supplied Widevine CDM]]
 
 ## Development
 - [[Ideas]]
