@@ -6,7 +6,7 @@ As some vendors want to supply their own Widevine CDM with their system, it is i
 - The vendor supplies a *libwidevinecdm-vendor.so* in the `DECRYPTERPATH`
 - InputStream Helper checks if this file exists, and if not already, links it as *libwidevinecdm.so*
 - InputStream Helper will skip trying to update *libwidevinecdm.so* and provide no options related to this to the user
-- InputStream Helper will indicate in the Information pane and in the settings that *Widevine CDM is supplied by the vendor*
+- InputStream Helper will indicate in the **Information pane** and in the settings that *"Widevine CDM is supplied by the vendor"*
 
 ## Vendor-implemented changes
 - The vendor can move `DECRYPTERPATH` out of the Kodi home directory (`special://home/cdm`) as long as it is writable
