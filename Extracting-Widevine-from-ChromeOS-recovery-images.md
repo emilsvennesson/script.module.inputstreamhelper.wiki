@@ -42,7 +42,7 @@ Using the following payload for stable:
 You can assemble your own image based on the following information:
 - A list of available versions
   - https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices
-  - https://cros-updates-serving.appspot.com/
+  - https://chromiumdash.appspot.com/serving-builds
   - http://omahaproxy.appspot.com/
 - A list of appids to use
   - http://cros-omahaproxy.appspot.com/all
